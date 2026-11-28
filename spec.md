@@ -1,4 +1,4 @@
-# AI SPEC — DamageCheck · Nhóm 4NPC · Phòng [XXX] · Zone [X]
+# AI SPEC — DamageCheck · Nhóm 4NPC · Phòng C304 · Zone 2
 
 > Mốc nộp: §7 chốt chuẩn "đạt" tại **CP2 19:30 Thứ Sáu 27/11** · §0–§7 nộp **CP3 10:00 Thứ Bảy 28/11** · đủ §0–§10 **CP4 14:30 Thứ Bảy 28/11** · §10 changelog ghi tiếp đến **23:59 Thứ Bảy 28/11**.
 > Đầu mỗi mục ghi bước guide (`02-guide.md` trong repo đề) chỉ cách điền. Mỗi mục ngắn, có số và nguồn; chi tiết để ở file được trỏ tới. Xoá dòng hướng dẫn trong ngoặc vuông khi điền xong.
@@ -229,3 +229,4 @@ Các tình huống dưới đây mô tả **hành vi mong muốn**, đối chi�
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
 | 28/11 14:39–21:54 | Thêm `reflection/` của 4 thành viên (Quân `6773caa`, Hiếu `2e4554e`, Khoa `dc56306`, Vĩnh `6b40478` → bản cuối `3e5d259`) | Theo guide 5.3 (mỗi người 1 file reflection). Không đổi chuẩn "đạt", câu thử, số bằng chứng, kết quả các lượt đã chạy hay code |
+| 28/11 tối (Vĩnh) | Điền dòng đầu `spec.md`: Phòng C304 · Zone 2 (thay chữ mẫu `[XXX]`, `[X]`) | Thông tin nộp bài còn thiếu; không đổi nội dung đánh giá |
