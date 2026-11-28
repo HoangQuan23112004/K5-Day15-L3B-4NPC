@@ -228,4 +228,4 @@ Các tình huống dưới đây mô tả **hành vi mong muốn**, đối chi�
 
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
-|  |  |  |
+| 28/11 14:39–21:54 | Thêm `reflection/` của 4 thành viên (Quân `6773caa`, Hiếu `2e4554e`, Khoa `dc56306`, Vĩnh `6b40478` → bản cuối `3e5d259`) | Theo guide 5.3 (mỗi người 1 file reflection). Không đổi chuẩn "đạt", câu thử, số bằng chứng, kết quả các lượt đã chạy hay code |
